@@ -1,0 +1,30 @@
+# Build outputs (rebuildable)
+build/
+dist/
+out/
+target/
+.cxx/
+.gradle/
+
+# Android / NDK
+*.apk
+*.aab
+*.o
+*.so.debug
+local.properties
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Secrets — never commit
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+
+# Proprietary assets forbidden by project rules (OEM .so / firmware / GMS)
+vendor-blobs/
